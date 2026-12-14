@@ -1,0 +1,5 @@
+nombre;apellidos;email;telefono
+Irene;Santos Ruiz;irene@example.com;600100104
+Eva;Duplicada;eva@example.com;600100105
+Mario;García Paz;mario@example.com;600100106
+Cliente;Incorrecto;correo-invalido;600100107
